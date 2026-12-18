@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "voice-music",
+    "slug": "voice-music",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light"
+  }
+}
