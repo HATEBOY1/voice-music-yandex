@@ -1,0 +1,146 @@
+# ========================
+# Python / STT service
+# ========================
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ========================
+# Vosk / STT models (большие файлы — не коммитим)
+# ========================
+models/**/*.zip
+models/**/*.onnx
+models/**/*.bin
+models/**/*.mdl
+models/**/*.fst
+models/**/*.ie
+models/**/*.dubm
+models/**/*.ubm
+models/**/*.stats
+models/**/*.conf
+models/**/*.txt
+models/**/*.vocab
+models/**/*.model
+models/ru/
+models/en/
+
+# но структуру папок и инструкции оставляем
+!models/.gitkeep
+!models/README.md
+
+# ========================
+# Go backend & desktop agent
+# ========================
+# бинарники
+backend-go/gateway
+backend-go/gateway.exe
+backend-go/*.exe
+desktop-agent/agent
+desktop-agent/agent.exe
+desktop-agent/*.exe
+
+# vendor (если решишь не коммитить — раскомментируй)
+# backend-go/vendor/
+# desktop-agent/vendor/
+
+# артефакты сборки
+*.test
+*.out
+coverage.txt
+coverage.html
+
+# ========================
+# Node / React frontend
+# ========================
+node_modules/
+frontend-react/node_modules/
+frontend-react/dist/
+frontend-react/build/
+frontend-react/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# ========================
+# Android / Kotlin
+# ========================
+android/.gradle/
+android/build/
+android/app/build/
+android/captures/
+android/local.properties
+android/.idea/
+android/*.iml
+android/app/*.iml
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+android/app/release/
+android/app/debug/
+
+# ========================
+# Tauri (если добавишь позже)
+# ========================
+frontend-react/src-tauri/target/
+frontend-react/src-tauri/gen/
+
+# ========================
+# IDE / редакторы
+# ========================
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ========================
+# Секреты и конфиги
+# ========================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+config.local.*
+yandex-token.txt
+oauth-token.*
+
+# ========================
+# Логи и временные файлы
+# ========================
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+*.orig
+test.wav
+tone.wav
+*.wav
+# но тестовые wav в репо моделей — оставляем, если нужны:
+!models/ru/test.wav
+
+# ========================
+# Прочее
+# ========================
+.DS_Store
+.Trashes
+ehthumbs.db
+Desktop.ini
